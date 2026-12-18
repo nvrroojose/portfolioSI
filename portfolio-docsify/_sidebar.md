@@ -1,0 +1,7 @@
+- [Inicio](/)
+- **UT2. Instalación de SO y software**
+  - [Tarea 1. GNU/Linux](/ut2/tarea1.md)
+  - [Tarea 2. Windows](/ut2/tarea2.md)
+  - [Tarea 3. Controladores](/ut2/tarea3.md)
+  - [Tarea 4. Apps en GNU/Linux](/ut2/tarea4.md)
+  - [Tarea 5. winget](/ut2/tarea5.md)
